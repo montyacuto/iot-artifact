@@ -20,3 +20,8 @@ python3 verify_offline.py --full-hashes
 
 See the archive's `README.md` for case-specific commands and `LICENSE.md` for
 the terms and provenance of its components.
+
+## Papers
+
+- [Pulling the Seam: Investigating LLM Code Review of Combinatorially Malicious Contributions in Robotics Software Supply Chains](papers/pulling-the-seam.pdf), the paper that this artifact accompanies.
+- [A Systematic Survey of Security Incidents and Threats in the Robotics Software Supply Chain](papers/robotics-supply-chain-survey.pdf), the companion survey.
